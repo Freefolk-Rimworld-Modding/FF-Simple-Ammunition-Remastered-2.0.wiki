@@ -4,7 +4,7 @@
 * [Freefolk](https://github.com/Freefolk-Rimworld-Modding/FF-Simple-Ammunition-Remastered-2.0/wiki/Freefolk)
 * [Vanilla Expanded](https://github.com/Freefolk-Rimworld-Modding/FF-Simple-Ammunition-Remastered-2.0/wiki/Vanilla-Expanded)
 * [Rim-Effect](https://github.com/Freefolk-Rimworld-Modding/FF-Simple-Ammunition-Remastered-2.0/wiki/Rim-Effect)
-
+* [Rimsenal](https://github.com/Freefolk-Rimworld-Modding/FF-Simple-Ammunition-Remastered-2.0/wiki/Rimsenal)
 
 Folder structure
 
