@@ -3,4 +3,4 @@
 * [Federation Faction Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=736172213)(Weapons)
 * [Feral Faction Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=736207111)(Weapons)
 
-Security Pack is planned at some point
+Security Pack is planned
