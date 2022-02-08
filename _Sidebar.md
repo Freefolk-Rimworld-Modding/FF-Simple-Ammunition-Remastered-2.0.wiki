@@ -14,6 +14,8 @@
 * [A Rimworld of Magic](https://github.com/Freefolk-Rimworld-Modding/FF-Simple-Ammunition-Remastered-2.0/wiki/Rimworld-of-Magic)
 * [Star Wars](https://github.com/Freefolk-Rimworld-Modding/FF-Simple-Ammunition-Remastered-2.0/wiki/Star-Wars)
 
+* [Races](https://github.com/Freefolk-Rimworld-Modding/FF-Simple-Ammunition-Remastered-2.0/wiki/Races)
+
 Folder structure
 
 Writing manual patches
