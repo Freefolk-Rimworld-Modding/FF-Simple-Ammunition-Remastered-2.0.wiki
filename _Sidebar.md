@@ -12,6 +12,7 @@
 * [Fallout Collaboration Project](https://github.com/Freefolk-Rimworld-Modding/FF-Simple-Ammunition-Remastered-2.0/wiki/Fallout-Collaboration-Project)
 * [Kitsune](https://github.com/Freefolk-Rimworld-Modding/FF-Simple-Ammunition-Remastered-2.0/wiki/Kitsune)
 * [A Rimworld of Magic](https://github.com/Freefolk-Rimworld-Modding/FF-Simple-Ammunition-Remastered-2.0/wiki/Rimworld-of-Magic)
+* [Star Wars](https://github.com/Freefolk-Rimworld-Modding/FF-Simple-Ammunition-Remastered-2.0/wiki/Star-Wars)
 
 Folder structure
 
