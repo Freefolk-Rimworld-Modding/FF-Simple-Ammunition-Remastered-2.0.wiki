@@ -8,7 +8,17 @@
 Folder structure
 
 Writing manual patches
+* Ranged Weapons
+* Turrets
+* Traders
+* Scenarios
+* Hediffs
 
 Writing auto patches
+* Ranged Weapons
+* Turrets
+* Traders
+* Scenarios
+* Hediffs
 
 Translation information
