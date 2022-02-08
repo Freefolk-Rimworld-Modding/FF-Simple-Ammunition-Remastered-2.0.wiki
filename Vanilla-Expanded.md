@@ -6,7 +6,7 @@
 
 [VFE Mechanoids](https://steamcommunity.com/sharedfiles/filedetails/?id=2329011599) (Scenarios)
 
-[VFE Medieval](https://steamcommunity.com/sharedfiles/filedetails/?id=2023513450) (weapons and Traders)
+[VFE Medieval](https://steamcommunity.com/sharedfiles/filedetails/?id=2023513450) (Weapons and Traders)
 
 [VFE Pirates](https://steamcommunity.com/sharedfiles/filedetails/?id=2723801948) (Weapons and scenarios)
 
