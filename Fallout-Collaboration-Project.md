@@ -1,1 +1,1 @@
-WIP, it's a long list
+WIP, it's a long list, but they all should be done unless a new one came out in the last month.
