@@ -1,3 +1,0 @@
-Supported Mods
-
-Folder Structure
