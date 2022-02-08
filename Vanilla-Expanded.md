@@ -8,7 +8,7 @@ VFE Mechanoids (Scenarios)
 
 VFE Medieval (weapons and Traders)
 
-VFE Pirates (Weapons and scenarios)
+[VFE Pirates](https://steamcommunity.com/sharedfiles/filedetails/?id=2723801948) (Weapons and scenarios)
 
 VFE Security (Turrets)
 
