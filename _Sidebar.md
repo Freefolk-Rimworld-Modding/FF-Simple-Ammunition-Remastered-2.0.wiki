@@ -25,6 +25,8 @@ Writing Patches
 * Traders
 * Scenarios
 * Hediffs
+* Apparel
+* Vehicles
 * ThinkTree and DutyDefs
 
 Translation Information
