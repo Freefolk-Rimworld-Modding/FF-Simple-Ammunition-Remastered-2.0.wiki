@@ -18,8 +18,6 @@
 * [Factions](https://github.com/Freefolk-Rimworld-Modding/FF-Simple-Ammunition-Remastered-2.0/wiki/Factions)
 * [Miscellaneous](https://github.com/Freefolk-Rimworld-Modding/FF-Simple-Ammunition-Remastered-2.0/wiki/Miscellaneous)
 
-Folder Structure
-
 Writing Patches
 * Ranged Weapons
 * Turrets
