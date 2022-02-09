@@ -1,1 +1,16 @@
 WIP, we have over 70 races patched so this is going to be a long list
+
+* [Androids](https://steamcommunity.com/sharedfiles/filedetails/?id=1541064015)()
+* [Android Tiers](https://steamcommunity.com/sharedfiles/filedetails/?id=1386412863)()
+* [AnimalgirlRace](https://steamcommunity.com/sharedfiles/filedetails/?id=2633385401)()
+* [Anthro Race](https://steamcommunity.com/sharedfiles/filedetails/?id=2455173560)()
+* [Apini Playable Race, Continued!](https://steamcommunity.com/sharedfiles/filedetails/?id=2204437968)()
+* [Arachne Race (Continued)](https://steamcommunity.com/sharedfiles/filedetails/?id=2571931604)()
+* [Astoriel Legacy](https://steamcommunity.com/sharedfiles/filedetails/?id=1342510409)()
+* [Astoriel Renewal](https://steamcommunity.com/sharedfiles/filedetails/?id=2532202062)()
+* [Aspero Race](https://steamcommunity.com/sharedfiles/filedetails/?id=2565624012)()
+* [Black Widows (Continued)](https://steamcommunity.com/sharedfiles/filedetails/?id=2243686995)()
+* [Borg Race (Continued)](https://steamcommunity.com/sharedfiles/filedetails/?id=2042715537)()
+* [Crystal race](https://steamcommunity.com/sharedfiles/filedetails/?id=1338611415)()
+* [Cutebold Race](https://steamcommunity.com/sharedfiles/filedetails/?id=2147295726)()
+* []()()
