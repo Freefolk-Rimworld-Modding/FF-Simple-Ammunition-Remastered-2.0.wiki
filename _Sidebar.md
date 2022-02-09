@@ -26,6 +26,6 @@
 * [Hediffs](https://github.com/Freefolk-Rimworld-Modding/FF-Simple-Ammunition-Remastered-2.0/wiki/Hediffs)
 * [Apparel](https://github.com/Freefolk-Rimworld-Modding/FF-Simple-Ammunition-Remastered-2.0/wiki/Apparel)
 * [Vehicles](https://github.com/Freefolk-Rimworld-Modding/FF-Simple-Ammunition-Remastered-2.0/wiki/Vehicles)
-* ThinkTree and DutyDefs
+* [ThinkTree and DutyDefs](https://github.com/Freefolk-Rimworld-Modding/FF-Simple-Ammunition-Remastered-2.0/wiki/ThinkTree-and-DutyDefs)
 
 [Translation Information](https://github.com/Freefolk-Rimworld-Modding/FF-Simple-Ammunition-Remastered-2.0/wiki/Translation-Information)
