@@ -1,1 +1,1 @@
-Another write last section since this is advanced usage, don't mess with this stuff unless you know what you're doing.
+Another write last section since this is advanced usage, don't mess with this stuff unless you know what you're doing. So far the only time I've had to use this is with the [SmurfeRim patch](https://github.com/Freefolk-Rimworld-Modding/FF-Simple-Ammunition-Remastered-2.0/blob/main/1.3/Mods/Races/SmurfeRim/Patches/Patches_Smurferim.xml).
