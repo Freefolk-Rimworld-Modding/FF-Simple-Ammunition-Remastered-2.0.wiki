@@ -22,7 +22,7 @@
 * Ranged Weapons
 * Turrets
 * Traders
-* Scenarios
+* [Scenarios](https://github.com/Freefolk-Rimworld-Modding/FF-Simple-Ammunition-Remastered-2.0/wiki/Scenarios)
 * [Hediffs](https://github.com/Freefolk-Rimworld-Modding/FF-Simple-Ammunition-Remastered-2.0/wiki/Hediffs)
 * [Apparel](https://github.com/Freefolk-Rimworld-Modding/FF-Simple-Ammunition-Remastered-2.0/wiki/Apparel)
 * [Vehicles](https://github.com/Freefolk-Rimworld-Modding/FF-Simple-Ammunition-Remastered-2.0/wiki/Vehicles)
