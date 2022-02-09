@@ -28,4 +28,4 @@ Writing Patches
 * Vehicles
 * ThinkTree and DutyDefs
 
-Translation Information
+[Translation Information](https://github.com/Freefolk-Rimworld-Modding/FF-Simple-Ammunition-Remastered-2.0/wiki/Translation-Information)
