@@ -16,20 +16,21 @@
 * [Races](https://github.com/Freefolk-Rimworld-Modding/FF-Simple-Ammunition-Remastered-2.0/wiki/Races)
 * [Factions](https://github.com/Freefolk-Rimworld-Modding/FF-Simple-Ammunition-Remastered-2.0/wiki/Factions)
 
-Folder structure
+Folder Structure
 
-Writing manual patches
+Writing Manual Patches
+* Ranged Weapons
+* Turrets
+* Traders
+* Scenarios
+* Hediffs
+* ThinkTree and DutyDefs
+
+Writing Auto Patches
 * Ranged Weapons
 * Turrets
 * Traders
 * Scenarios
 * Hediffs
 
-Writing auto patches
-* Ranged Weapons
-* Turrets
-* Traders
-* Scenarios
-* Hediffs
-
-Translation information
+Translation Information
