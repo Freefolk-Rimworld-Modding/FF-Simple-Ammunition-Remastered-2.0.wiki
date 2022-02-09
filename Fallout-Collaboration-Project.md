@@ -1,5 +1,3 @@
-WIP, it's a long list, but they all should be done unless a new one came out in the last month.
-
 * [FCP Fallout New Vegas Assault Rifles and LMG Pack!](https://steamcommunity.com/sharedfiles/filedetails/?id=2538737483)(Weapons)
 * [FCP Berts Fallout Armory!](https://steamcommunity.com/sharedfiles/filedetails/?id=2617012006)(Weapons)
 * [FCP Captain Cosmos Pack!](https://steamcommunity.com/sharedfiles/filedetails/?id=2603232454)(Weapons)
