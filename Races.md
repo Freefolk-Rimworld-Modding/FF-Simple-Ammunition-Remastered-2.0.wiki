@@ -58,7 +58,7 @@ WIP, we have over 70 races patched so this is going to be a long list
 * [NewRatkinPlus](https://steamcommunity.com/sharedfiles/filedetails/?id=1578693166)()
 * [Revia Race](https://steamcommunity.com/sharedfiles/filedetails/?id=2020041005)()
 * [RimVali: Far From Avalon](https://steamcommunity.com/sharedfiles/filedetails/?id=2180380125)()
-* [Fallout Races: The Robots Pack (Continued)](https://steamcommunity.com/sharedfiles/filedetails/?id=2347136687)()
+* !Github only until next update! [Fallout Races: The Robots Pack (Continued)](https://steamcommunity.com/sharedfiles/filedetails/?id=2347136687)()
 * [Rockmen race](https://steamcommunity.com/sharedfiles/filedetails/?id=2027296393)()
 * []()()
 * []()()
