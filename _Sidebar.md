@@ -28,9 +28,7 @@ Writing Manual Patches
 
 Writing Auto Patches
 * Ranged Weapons
-* Turrets
 * Traders
 * Scenarios
-* Hediffs
 
 Translation Information
