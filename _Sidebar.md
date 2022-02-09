@@ -23,7 +23,7 @@
 * Turrets
 * Traders
 * Scenarios
-* Hediffs
+* [Hediffs](https://github.com/Freefolk-Rimworld-Modding/FF-Simple-Ammunition-Remastered-2.0/wiki/Hediffs)
 * [Apparel](https://github.com/Freefolk-Rimworld-Modding/FF-Simple-Ammunition-Remastered-2.0/wiki/Apparel)
 * [Vehicles](https://github.com/Freefolk-Rimworld-Modding/FF-Simple-Ammunition-Remastered-2.0/wiki/Vehicles)
 * ThinkTree and DutyDefs
