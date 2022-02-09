@@ -18,17 +18,12 @@
 
 Folder Structure
 
-Writing Manual Patches
+Writing Patches
 * Ranged Weapons
 * Turrets
 * Traders
 * Scenarios
 * Hediffs
 * ThinkTree and DutyDefs
-
-Writing Auto Patches
-* Ranged Weapons
-* Traders
-* Scenarios
 
 Translation Information
