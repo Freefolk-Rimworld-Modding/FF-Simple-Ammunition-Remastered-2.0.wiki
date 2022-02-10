@@ -7,7 +7,6 @@
 * [Rim-Effect](https://github.com/Freefolk-Rimworld-Modding/FF-Simple-Ammunition-Remastered-2.0/wiki/Rim-Effect)
 * [Rimsenal](https://github.com/Freefolk-Rimworld-Modding/FF-Simple-Ammunition-Remastered-2.0/wiki/Rimsenal)
 * [RimmuNation](https://github.com/Freefolk-Rimworld-Modding/FF-Simple-Ammunition-Remastered-2.0/wiki/RimmuNation)
-* [RimFantasy](https://github.com/Freefolk-Rimworld-Modding/FF-Simple-Ammunition-Remastered-2.0/wiki/RimFantasy)
 * [ALIEN's Armories](https://github.com/Freefolk-Rimworld-Modding/FF-Simple-Ammunition-Remastered-2.0/wiki/ALIEN's-Armories)
 * [Eccentric Tech](https://github.com/Freefolk-Rimworld-Modding/FF-Simple-Ammunition-Remastered-2.0/wiki/Eccentric-Tech)
 * [Fallout Collaboration Project](https://github.com/Freefolk-Rimworld-Modding/FF-Simple-Ammunition-Remastered-2.0/wiki/Fallout-Collaboration-Project)
