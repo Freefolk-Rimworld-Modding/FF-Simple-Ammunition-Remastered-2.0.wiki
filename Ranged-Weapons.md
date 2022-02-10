@@ -64,7 +64,17 @@ Note: Comments are where I put reference notes while I write patches.
 
 **Proper Shotguns**
 
-Todo
+If the weapon you're patching is supported then you're likely going to use the following patch to offer different balance, the PatchOperationAdd's are abbreviated for space and copy the Reloading patch above.
+
+```
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>[XND] Proper Shotguns (Continued)</li>
+    </mods>
+    <match Class="PatchOperationAdd" />
+    <nomatch Class="PatchOperationAdd" />
+  </Operation>
+```
 
 **Animal Behaviors**
 
