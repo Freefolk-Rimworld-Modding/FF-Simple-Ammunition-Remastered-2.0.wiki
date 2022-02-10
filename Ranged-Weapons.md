@@ -1,19 +1,29 @@
 # Manual Patching with Vanilla
 ***
-[Example](https://github.com/Freefolk-Rimworld-Modding/FF-Simple-Ammunition-Remastered-2.0/blob/main/1.3/Patches/Patches_Vanilla.xml)
-
 Each individual weapon gets 3 Patches, safety check, reloading code, then animal behaviors.
 
 **Safety Check**
 
 The first patch just checks to see if the comps node is there and adds it if it isn't. This is just there to solve compatibility problems, and if there is a problem with this in the future it's likely because the other mod needs a safety check too or needs to be loaded before Simple Ammo.
 
+```
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="Your_Def"]/comps</xpath>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="Your_Def"]</xpath>
+      <value>
+        <comps />
+      </value>
+    </nomatch>
+  </Operation>
+```
+
 **Reloading Code**
 
 Most of the nodes available are straight forward, but to help clarify everything:
 
 * compClass - Supports Reloading.CompReloadable and Reloading.CompChangeableAmmo, you probably want the first one, the second is advanced usage
-* MaxShots - As it says, this multiplied by ItemsPerShot gives the total ammo needed to reload
+* MaxShots - As it says, this multiplied by ItemsPerShot gives the total ammo needed to reload. Typically you want this to be a multiple of the burstShotCount.
 * ItemsPerShot - Amount of ammo used per shot. Ammo per burst is not yet supported.
 * ReloadTimePerShot - This multiplied by MaxShots will give reload time in real life seconds.
 * ReloadSound - Sound played when reloading
@@ -22,6 +32,32 @@ Most of the nodes available are straight forward, but to help clarify everything
 * NewVerbClass - This node is optional, it will replace the verb with the one you specify. Makes one less patch operation if making a single use weapon reloadable, like rocket launchers.
 * GenerateBackupWeapon - This node is optional, and accepts a boolean(true/false). I still need to play with this one, but the name is obvious enough.
 
+```
+    <Operation Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="Your_Def"]/comps</xpath>
+        <value>
+            <li Class="Reloading.CompProperties_Reloadable">
+                <compClass>Reloading.CompReloadable</compClass>
+                <MaxShots>#</MaxShots> <!-- burstShotCount # -->
+                <ItemsPerShot>#</ItemsPerShot>
+                <ReloadTimePerShot>#</ReloadTimePerShot>
+                <ReloadSound>Sound</ReloadSound>
+                <AmmoFilter>
+                    <thingDefs> <!-- Real Life ammo for reference -->
+                        <li>Your_Ammo</li>
+                        <li>Another_Ammo</li>
+                    </thingDefs>
+                </AmmoFilter>
+                <GenerateAmmo>
+                    <Your_Ammo>#~#</Your_Ammo>
+                    <Another_Ammo>#~#</Another_Ammo>
+                </GenerateAmmo>
+                <NewVerbClass>Verb</NewVerbClass>
+                <GenerateBackupWeapon>booleen</GenerateBackupWeapon>
+            </li>
+        </value>
+    </Operation>
+```
 
 **Animal Behaviors**
 
@@ -31,15 +67,69 @@ Most of the nodes available are straight forward, but to help clarify everything
 
 As it turns out this one part of Animal Behaviors from VEF can be applied almost anywhere, so I used it here to add what ammo weapons use to their info screens. PatchOperationAddModExtension itself has a safety check built in so we don't need one like the comps node, which ironically leads into the next section.
 
+```
+  <Operation Class="PatchOperationAddModExtension">
+    <xpath>Defs/ThingDef[defName="Your_Def"]</xpath>
+    <value>
+      <li Class="AnimalBehaviours.AnimalStatExtension">
+        <statToAdd>
+          <li>FF_Ammo_Type</li>	
+        </statToAdd>
+        <statValues>
+          <li>FF_Potato_Ammo</li>
+        </statValues>
+        <statDescriptions>
+          <li>FF_Potato_Desc</li>
+        </statDescriptions>
+      </li>
+    </value>
+  </Operation>
+```
+
 # Manual Patching with XML Extensions
 ***
-Todo, I need to write up an example.
-
-Using vanilla patch operations gets the job done, but with XML Extensions we can add everything in one patch operation.
-
 [XmlExtensions.PatchOperationSafeAdd](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.PatchOperationSafeAdd)
 
-Adding another dependency for one patch operation seems silly, but one day we may add it.
+Using vanilla patch operations gets the job done, but with XML Extensions we can add everything in one patch operation. Adding another dependency for one patch operation seems silly, but one day we may add it.
+
+```
+  <Operation Class="XmlExtensions.PatchOperationSafeAdd">
+    <xpath>Defs/ThingDef[defName="Gun_ChargeRifle"]</xpath>
+    <safetyDepth>1</safetyDepth>
+    <value>
+      <comps>
+        <li Class="Reloading.CompProperties_Reloadable">
+          <compClass>Reloading.CompReloadable</compClass>
+          <MaxShots>45</MaxShots>
+          <AmmoFilter>
+            <thingDefs>
+              <li>FF_Ammunition_Spacer</li>
+            </thingDefs>
+          </AmmoFilter>
+          <ItemsPerShot>1</ItemsPerShot>
+          <ReloadTimePerShot>0.03</ReloadTimePerShot>
+          <ReloadSound>Standard_Reload</ReloadSound>
+          <GenerateAmmo>
+            <FF_Ammunition_Spacer>90~135</FF_Ammunition_Spacer>
+          </GenerateAmmo>
+        </li>
+      </comps>
+      <modExtensions>
+        <li Class="AnimalBehaviours.AnimalStatExtension">
+          <statToAdd>
+            <li>FF_Ammo_Type</li>	
+          </statToAdd>
+          <statValues>
+            <li>FF_Spacer_Ammo</li>
+          </statValues>
+          <statDescriptions>
+            <li>FF_Spacer_Desc</li>
+          </statDescriptions>
+        </li>
+      </modExtensions>
+    </value>
+  </Operation>
+```
 
 # Auto Patching with XML Extensions
 ***
