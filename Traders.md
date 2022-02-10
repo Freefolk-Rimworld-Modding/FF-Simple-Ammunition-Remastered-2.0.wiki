@@ -1,12 +1,34 @@
 # Manual Patching with Vanilla
 ***
-Todo
+Patching traders is straight forward.
 
-[Example](https://github.com/Freefolk-Rimworld-Modding/FF-Simple-Ammunition-Remastered-2.0/blob/main/1.3/Patches/Patches_Vanilla_TraderKinds.xml)
+```
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/TraderKindDef[defName="Base_Neolithic_Standard"]/stockGenerators</xpath>
+    <value>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>FF_Ammunition_Primitive</thingDef>
+        <countRange>300~500</countRange>
+      </li>
+    </value>
+  </Operation>
+```
 
 # Auto Patching with Vanilla
 ***
-Todo
+This is untested, it should add ammo to every trader that sells neolithic weapons.
+
+```
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/TraderKindDef/stockGenerators/li[@Class="StockGenerator_WeaponsRanged" and maxTechLevelGenerate="Neolithic"]/..</xpath>
+    <value>
+      <li Class="StockGenerator_SingleDef">
+        <thingDef>FF_Ammunition_Primitive</thingDef>
+        <countRange>300~500</countRange>
+      </li>
+    </value>
+  </Operation>
+```
 
 # Auto Patching with XML Extensions
 ***
