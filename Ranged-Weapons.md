@@ -46,16 +46,16 @@ Most of the nodes available are straight forward, but to help clarify everything
                     <thingDefs> <!-- Real Life ammo for reference -->
                         <li>Your_Ammo</li>
                         <li>Another_Ammo</li>
-                        <li>Steel</li>
+                        <li>RawPotatoes</li>
                     </thingDefs>
                 </AmmoFilter>
                 <GenerateAmmo>
                     <Your_Ammo>#~#</Your_Ammo>
                     <Another_Ammo>#~#</Another_Ammo>
-                    <Steel>
+                    <RawPotatoes>
                       <Min>#</Min>
                       <Max>#</Max>
-                    </Steel>
+                    </RawPotatoes>
                 </GenerateAmmo>
                 <NewVerbClass>Verb</NewVerbClass>
                 <GenerateBackupWeapon>booleen</GenerateBackupWeapon>
