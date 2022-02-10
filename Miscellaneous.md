@@ -12,6 +12,7 @@
 * !Github only until next update! [Industrial Armory](https://steamcommunity.com/sharedfiles/filedetails/?id=2490320019)(Weapons)
 * [LTS Military](https://steamcommunity.com/sharedfiles/filedetails/?id=2567789792)(Weapons)
 * [Potato Cannon](https://steamcommunity.com/sharedfiles/filedetails/?id=2173478297)(Weapons)
+* [RimFantasy - Arcane Weapons](https://steamcommunity.com/sharedfiles/filedetails/?id=2651522590)(Weapons)
 * [Rust: Handmade Weapons](https://steamcommunity.com/sharedfiles/filedetails/?id=2183847606)(Weapons)
 * [Simons Guns](https://steamcommunity.com/sharedfiles/filedetails/?id=2037103225)(Weapons)
 * [Star Crafters Armory](https://steamcommunity.com/sharedfiles/filedetails/?id=2491646797)(Weapons)
