@@ -1,13 +1,40 @@
 # Manual Patching with Vanilla
 ***
-Todo
-
 [Example](https://github.com/Freefolk-Rimworld-Modding/FF-Simple-Ammunition-Remastered-2.0/blob/main/1.3/Patches/Patches_Vanilla.xml)
+
+Each individual weapon gets 3 Patches, safety check, reloading code, then animal behaviors.
+
+**Safety Check**
+
+The first patch just checks to see if the comps node is there and adds it if it isn't. This is just there to solve compatibility problems, and if there is a problem with this in the future it's likely because the other mod needs a safety check too or needs to be loaded before Simple Ammo.
+
+**Reloading Code**
+
+Most of the nodes available are straight forward, but to help clarify everything:
+
+* compClass - Supports Reloading.CompReloadable and Reloading.CompChangeableAmmo, you probably want the first one, the second is advanced usage
+* MaxShots - As it says, this multiplied by ItemsPerShot gives the total ammo needed to reload
+* ItemsPerShot - Amount of ammo used per shot. Ammo per burst is not yet supported.
+* ReloadTimePerShot - This multiplied by MaxShots will give reload time in real life seconds.
+* ReloadSound - Sound played when reloading
+* AmmoFilter - Supports both thingDefs and categories, and will handle multiple types of ammo. For the purposes of Simple Ammo we only use thingDef and one ammo type at a time, but this info can be handy if using CompChangeableAmmo.
+* GenerateAmmo - This node is optional, how much ammo for npc's to spawn with, can support multiple items which can be useful if using CompChangeableAmmo.
+* NewVerbClass - This node is optional, it will replace the verb with the one you specify. Makes one less patch operation if making a single use weapon reloadable, like rocket launchers.
+* GenerateBackupWeapon - This node is optional, and accepts a boolean(true/false). I still need to play with this one, but the name is obvious enough.
+
+
+**Animal Behaviors**
+
+[VEF Wiki Page](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Animal-Behaviours-Def-Extensions) 
+
+[Reference this file for language information](https://github.com/Freefolk-Rimworld-Modding/FF-Simple-Ammunition-Remastered-2.0/blob/main/Languages/English/Keyed/Misc_Gameplay.xml) More can be added if needed.
+
+As it turns out this one part of Animal Behaviors from VEF can be applied almost anywhere, so I used it here to add what ammo weapons use to their info screens. PatchOperationAddModExtension itself has a safety check built in so we don't need one like the comps node, which ironically leads into the next section.
 
 # Manual Patching with XML Extensions
 ***
-Todo
+Todo, I need to write up an example.
 
 # Auto Patching with XML Extensions
 ***
-Todo
+Todo, the example for this one is complex.
