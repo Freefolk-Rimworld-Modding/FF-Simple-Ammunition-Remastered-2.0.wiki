@@ -32,26 +32,24 @@ Most of the nodes available are straight forward, but to help clarify everything
 * NewVerbClass - This node is optional, it will replace the verb with the one you specify. Makes one less patch operation if making a single use weapon reloadable, like rocket launchers.
 * GenerateBackupWeapon - This node is optional, and accepts a boolean(true/false). I still need to play with this one, but the name is obvious enough.
 
+Note: Comments are where I put reference notes while I write patches.
+
 ```
     <Operation Class="PatchOperationAdd">
         <xpath>Defs/ThingDef[defName="Your_Def"]/comps</xpath>
         <value>
             <li Class="Reloading.CompProperties_Reloadable">
                 <compClass>Reloading.CompReloadable</compClass>
-                <MaxShots>#</MaxShots> <!-- burstShotCount # -->
+                <MaxShots>#</MaxShots> <!-- burstShotCount # reference -->
                 <ItemsPerShot>#</ItemsPerShot>
                 <ReloadTimePerShot>#</ReloadTimePerShot>
                 <ReloadSound>Sound</ReloadSound>
                 <AmmoFilter>
                     <thingDefs> <!-- Real Life ammo for reference -->
-                        <li>Your_Ammo</li>
-                        <li>Another_Ammo</li>
                         <li>RawPotatoes</li>
                     </thingDefs>
                 </AmmoFilter>
                 <GenerateAmmo>
-                    <Your_Ammo>#~#</Your_Ammo>
-                    <Another_Ammo>#~#</Another_Ammo>
                     <RawPotatoes>
                       <Min>#</Min>
                       <Max>#</Max>
