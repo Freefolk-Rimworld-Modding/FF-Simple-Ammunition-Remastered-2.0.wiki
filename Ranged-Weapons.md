@@ -35,6 +35,12 @@ As it turns out this one part of Animal Behaviors from VEF can be applied almost
 ***
 Todo, I need to write up an example.
 
+Using vanilla patch operations gets the job done, but with XML Extensions we can add everything in one patch operation.
+
+[XmlExtensions.PatchOperationSafeAdd](https://github.com/15adhami/XmlExtensions/wiki/XmlExtensions.PatchOperationSafeAdd)
+
+Adding another dependency for one patch operation seems silly, but one day we may add it.
+
 # Auto Patching with XML Extensions
 ***
 Todo, the example for this one is complex.
