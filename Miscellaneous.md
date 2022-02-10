@@ -2,6 +2,7 @@
 * [Anti Material Rifle](https://steamcommunity.com/sharedfiles/filedetails/?id=732511524)(Weapons)
 * [Apex: Rimworld Legends (Continued)](https://steamcommunity.com/sharedfiles/filedetails/?id=2567847051)(Weapons)
 * [The Black Armory](https://steamcommunity.com/sharedfiles/filedetails/?id=2384135760)(Weapons)
+* !Github only until next update! [[JDS] Star Wars BlasTech Industries](https://steamcommunity.com/sharedfiles/filedetails/?id=1911155594)(Weapons)
 * [Bootleggers Arsenal](https://steamcommunity.com/sharedfiles/filedetails/?id=2564928546)(Weapons)
 * [Bulgarian Imperial Uniforms](https://steamcommunity.com/sharedfiles/filedetails/?id=2672672988)(Weapons)
 * [Crossbows](https://steamcommunity.com/sharedfiles/filedetails/?id=2586337833)(Weapons)
