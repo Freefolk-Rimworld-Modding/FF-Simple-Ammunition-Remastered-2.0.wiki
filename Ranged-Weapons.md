@@ -62,6 +62,10 @@ Note: Comments are where I put reference notes while I write patches.
     </Operation>
 ```
 
+**Proper Shotguns**
+
+Todo
+
 **Animal Behaviors**
 
 [VEF Wiki Page](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Animal-Behaviours-Def-Extensions) 
