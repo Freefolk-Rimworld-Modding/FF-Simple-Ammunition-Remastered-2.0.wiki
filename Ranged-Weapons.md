@@ -46,11 +46,16 @@ Most of the nodes available are straight forward, but to help clarify everything
                     <thingDefs> <!-- Real Life ammo for reference -->
                         <li>Your_Ammo</li>
                         <li>Another_Ammo</li>
+                        <li>Steel</li>
                     </thingDefs>
                 </AmmoFilter>
                 <GenerateAmmo>
                     <Your_Ammo>#~#</Your_Ammo>
                     <Another_Ammo>#~#</Another_Ammo>
+                    <Steel>
+                      <Min>#</Min>
+                      <Max>#</Max>
+                    </Steel>
                 </GenerateAmmo>
                 <NewVerbClass>Verb</NewVerbClass>
                 <GenerateBackupWeapon>booleen</GenerateBackupWeapon>
@@ -63,7 +68,7 @@ Most of the nodes available are straight forward, but to help clarify everything
 
 [VEF Wiki Page](https://github.com/AndroidQuazar/VanillaExpandedFramework/wiki/Animal-Behaviours-Def-Extensions) 
 
-[Reference this file for language information](https://github.com/Freefolk-Rimworld-Modding/FF-Simple-Ammunition-Remastered-2.0/blob/main/Languages/English/Keyed/Misc_Gameplay.xml) More can be added if needed.
+[Reference this file for language information](https://github.com/Freefolk-Rimworld-Modding/FF-Simple-Ammunition-Remastered-2.0/blob/main/Languages/English/Keyed/Misc_Gameplay.xml)
 
 As it turns out this one part of Animal Behaviors from VEF can be applied almost anywhere, so I used it here to add what ammo weapons use to their info screens. PatchOperationAddModExtension itself has a safety check built in so we don't need one like the comps node, which ironically leads into the next section.
 
