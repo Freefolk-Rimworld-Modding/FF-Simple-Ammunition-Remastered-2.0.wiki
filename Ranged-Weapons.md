@@ -20,17 +20,19 @@ The first patch just checks to see if the comps node is there and adds it if it 
 
 **Reloading Code**
 
+Note:This is NOT an official wiki for the Reloading code form VEF, when one is written a link will be provided and this information will be rewritten to reference official documentation.
+
 Most of the nodes available are straight forward, but to help clarify everything:
 
 * compClass - Supports Reloading.CompReloadable and Reloading.CompChangeableAmmo, you probably want the first one, the second is advanced usage
-* MaxShots - As it says, this multiplied by ItemsPerShot gives the total ammo needed to reload. Typically you want this to be a multiple of the burstShotCount.
+* MaxShots - As it says, this multiplied by ItemsPerShot gives the total ammo needed to reload. Typically you want this to be a multiple of the burstShotCount, and needs to be at least the burstShotCount or else it will refuse to shoot. Note: burstShotCount comes from the weapon itself, and will default to one if not specified.
 * ItemsPerShot - Amount of ammo used per shot. Ammo per burst is not yet supported.
 * ReloadTimePerShot - This multiplied by MaxShots will give reload time in real life seconds.
 * ReloadSound - Sound played when reloading
 * AmmoFilter - Supports both thingDefs and categories, and will handle multiple types of ammo. For the purposes of Simple Ammo we only use thingDef and one ammo type at a time, but this info can be handy if using CompChangeableAmmo.
 * GenerateAmmo - This node is optional, how much ammo for npc's to spawn with, can support multiple items which can be useful if using CompChangeableAmmo.
 * NewVerbClass - This node is optional, it will replace the verb with the one you specify. Makes one less patch operation if making a single use weapon reloadable, like rocket launchers.
-* GenerateBackupWeapon - This node is optional, and accepts a boolean(true/false). I still need to play with this one, but the name is obvious enough.
+* GenerateBackupWeapon - This node is optional, and accepts a boolean(true/false). I still need to play with this one, but the name is obvious enough. Check out [Reloadable Rockets](https://steamcommunity.com/sharedfiles/filedetails/?id=2364529134) to see a functional example of how to use this.
 
 Note: Comments are where I put reference notes while I write patches.
 
