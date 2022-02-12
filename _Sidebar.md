@@ -10,6 +10,7 @@
 * [ALIEN's Armories](https://github.com/Freefolk-Rimworld-Modding/FF-Simple-Ammunition-Remastered-2.0/wiki/ALIEN's-Armories)
 * [Eccentric Tech](https://github.com/Freefolk-Rimworld-Modding/FF-Simple-Ammunition-Remastered-2.0/wiki/Eccentric-Tech)
 * [Fallout Collaboration Project](https://github.com/Freefolk-Rimworld-Modding/FF-Simple-Ammunition-Remastered-2.0/wiki/Fallout-Collaboration-Project)
+* [JangoD'soul](https://github.com/Freefolk-Rimworld-Modding/FF-Simple-Ammunition-Remastered-2.0/wiki/JangoD'soul)
 * [Kitsune](https://github.com/Freefolk-Rimworld-Modding/FF-Simple-Ammunition-Remastered-2.0/wiki/Kitsune)
 * [Races](https://github.com/Freefolk-Rimworld-Modding/FF-Simple-Ammunition-Remastered-2.0/wiki/Races)
 * [Factions](https://github.com/Freefolk-Rimworld-Modding/FF-Simple-Ammunition-Remastered-2.0/wiki/Factions)
