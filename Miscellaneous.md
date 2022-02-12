@@ -13,6 +13,7 @@
 * [Potato Cannon](https://steamcommunity.com/sharedfiles/filedetails/?id=2173478297)(Weapons)
 * [RimFantasy - Arcane Weapons](https://steamcommunity.com/sharedfiles/filedetails/?id=2651522590)(Weapons)
 * [Rust: Handmade Weapons](https://steamcommunity.com/sharedfiles/filedetails/?id=2183847606)(Weapons)
+* !Github only until next update! [Save Our Ship 2](https://steamcommunity.com/sharedfiles/filedetails/?id=1909914131)(Scenarios)
 * [Simons Guns](https://steamcommunity.com/sharedfiles/filedetails/?id=2037103225)(Weapons)
 * [Star Crafters Armory](https://steamcommunity.com/sharedfiles/filedetails/?id=2491646797)(Weapons)
 * !Github only until next update! [Superb Prosthetics](https://steamcommunity.com/sharedfiles/filedetails/?id=2714931682)(Hediffs)
