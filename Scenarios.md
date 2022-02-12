@@ -32,6 +32,21 @@ I still need to test this bit of code, but it should be straight forward. Every 
   </Operation>
 ```
 
+This maybe faster, again I need to do some testing.
+
+```
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ScenarioDef[scenario/parts/li/thingDef="Gun_Revolver"]/scenario/parts</xpath>
+    <value>
+      <li Class="ScenPart_StartingThing_Defined">
+        <def>StartingThing_Defined</def>
+        <thingDef>FF_Ammunition_Industrial</thingDef>
+        <count>150</count>
+      </li>
+    </value>
+  </Operation>
+```
+
 # Auto Patching with XML Extensions
 ***
 Todo
