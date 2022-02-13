@@ -3,7 +3,7 @@
 * [Vanilla Factions Expanded - Insectoid](https://steamcommunity.com/sharedfiles/filedetails/?id=2149755445) (Weapons and scenarios)
 * [Vanilla Factions Expanded - Mechanoids](https://steamcommunity.com/sharedfiles/filedetails/?id=2329011599) (Scenarios)
 * [Vanilla Factions Expanded - Medieval](https://steamcommunity.com/sharedfiles/filedetails/?id=2023513450) (Weapons and Traders)
-* !Github only until next update! [Vanilla Factions Expanded - Pirates](https://steamcommunity.com/sharedfiles/filedetails/?id=2723801948) (Weapons and scenarios)
+* [Vanilla Factions Expanded - Pirates](https://steamcommunity.com/sharedfiles/filedetails/?id=2723801948) (Weapons and scenarios)
 * [Vanilla Factions Expanded - Settlers](https://steamcommunity.com/sharedfiles/filedetails/?id=2052918119) (Weapons and scenarios)
 * [Vanilla Factions Expanded - Vikings](https://steamcommunity.com/sharedfiles/filedetails/?id=2231295285) (Weapons, traders, and scenarios)
 * [Vanilla Furniture Expanded - Security](https://steamcommunity.com/sharedfiles/filedetails/?id=1845154007) (Turrets)
