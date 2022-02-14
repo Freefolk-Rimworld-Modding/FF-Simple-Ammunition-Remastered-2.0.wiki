@@ -166,8 +166,9 @@ Still not compact enough? Let's write some PatchDefs and feed them variables fro
     <li>XYZ_Spacer_Patch_MaxShots</li>
     <li>XYZ_Spacer_Patch_ItemsPerShot</li>
     <li>XYZ_Spacer_Patch_ReloadTimePerShot</li>
-    <li>XYZ_Spacer_Patch_GenerateAmmomin</li>
-    <li>XYZ_Spacer_Patch_GenerateAmmomax</li>
+    <li>XYZ_Spacer_Patch_ReloadSound</li>
+    <li>XYZ_Spacer_Patch_GenerateAmmo_min</li>
+    <li>XYZ_Spacer_Patch_GenerateAmmo_max</li>
   </parameters>
   <apply>
    <Operation Class="XmlExtensions.PatchOperationSafeAdd">
@@ -185,11 +186,11 @@ Still not compact enough? Let's write some PatchDefs and feed them variables fro
           </AmmoFilter>
           <ItemsPerShot>{XYZ_Spacer_Patch_ItemsPerShot}</ItemsPerShot>
           <ReloadTimePerShot>{XYZ_Spacer_Patch_ReloadTimePerShot}</ReloadTimePerShot>
-          <ReloadSound>Standard_Reload</ReloadSound>
+          <ReloadSound>{XYZ_Spacer_Patch_ReloadSound}</ReloadSound>
           <GenerateAmmo>
             <FF_Ammunition_Spacer>
-              <min>{XYZ_Spacer_Patch_GenerateAmmomin}</min>
-              <max>{XYZ_Spacer_Patch_GenerateAmmomax}</max>
+              <min>{XYZ_Spacer_Patch_GenerateAmmo_min}</min>
+              <max>{XYZ_Spacer_Patch_GenerateAmmo_max}</max>
             </FF_Ammunition_Spacer>
           </GenerateAmmo>
         </li>
@@ -224,6 +225,7 @@ Then we just use XmlExtensions.ApplyPatch for each weapon:
         <li>0.03</li>
         <li>90</li>
         <li>135</li>
+        <li>Standard_Reload</li>
     </arguments>
 </Operation>
 ```
