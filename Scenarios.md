@@ -56,7 +56,7 @@ This maybe faster, again I need to do some testing.
 
 This example still needs testing.
 
-The above examples will work fine, but with CreateVariable we can be more precise and add more ammo if there is a count defined for the weapon. I was going to use Math for this example, but CreateVariable has it built in.
+The above examples will work fine, but with CreateVariable we can be more precise and add more ammo if there is a count defined for the weapon. Even if we hit all vanilla weapons there will still be plenty of edge cases that will be easier to manually patch.
 
 ```
   <Operation Class="XmlExtensions.ForEach"> <!-- Runs this for each ScenarioDef, filtering out ones without Gun_Revolver -->
@@ -87,3 +87,5 @@ The above examples will work fine, but with CreateVariable we can be more precis
     </apply>
   </Operation>
 ```
+
+[Functional example for Yayo's Combat 3](https://github.com/BBLKepling/Yayo-s-Combat-3-Scenario-Auto-Patcher/blob/main/1.3/Patches/Auto_Patcher_Scenarios.xml)
