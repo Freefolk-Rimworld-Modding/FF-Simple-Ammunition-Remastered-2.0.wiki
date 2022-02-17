@@ -20,7 +20,7 @@ The first patch just checks to see if the comps node is there and adds it if it 
 
 **Reloading Code**
 
-Note:This is NOT an official wiki for the Reloading code form VEF, when one is written a link will be provided and this information will be rewritten to reference official documentation.
+Note:This is NOT an official wiki for the Reloading code form VEF, when one is written for 1.3 a link will be provided and this information will be rewritten to reference official documentation. [Old 1.2 Wiki](https://github.com/legodude17/LegoBricks/wiki/Reloading)
 
 Most of the nodes available are straight forward, but to help clarify everything:
 
