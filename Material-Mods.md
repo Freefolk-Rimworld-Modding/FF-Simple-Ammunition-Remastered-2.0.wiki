@@ -10,3 +10,4 @@ Industrial Ammo can be crafted with Lead with these mods:
 * [Cupro's Alloys (Continued)](https://steamcommunity.com/sharedfiles/filedetails/?id=2019702358)
 * [TMaterials - Metals](https://steamcommunity.com/sharedfiles/filedetails/?id=2531576095)
 * [RimCookie - Aesthetic Materials](https://steamcommunity.com/sharedfiles/filedetails/?id=2451582772)
+* !Github only until next Steam update! [Wolfhaul Core Metals](https://steamcommunity.com/sharedfiles/filedetails/?id=2760316066)
