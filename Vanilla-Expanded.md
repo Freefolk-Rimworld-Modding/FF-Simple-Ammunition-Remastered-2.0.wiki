@@ -1,6 +1,6 @@
 * [Vanilla Apparel Expanded - Accessories](https://steamcommunity.com/sharedfiles/filedetails/?id=2521176396) (mini-turret pack patched to use ammo)
 * [Vanilla Factions Expanded - Ancients](https://steamcommunity.com/sharedfiles/filedetails/?id=2654846754) (Turrets and scenarios)
-* [Vanilla Factions Expanded - Classical](https://steamcommunity.com/sharedfiles/filedetails/?id=2787850474) (Traders, Turret is WIP)
+* !Github only until next Steam update! [Vanilla Factions Expanded - Classical](https://steamcommunity.com/sharedfiles/filedetails/?id=2787850474) (Traders, Turret is WIP)
 * [Vanilla Factions Expanded - Insectoid](https://steamcommunity.com/sharedfiles/filedetails/?id=2149755445) (Weapons and scenarios)
 * [Vanilla Factions Expanded - Mechanoids](https://steamcommunity.com/sharedfiles/filedetails/?id=2329011599) (Scenarios)
 * [Vanilla Factions Expanded - Medieval](https://steamcommunity.com/sharedfiles/filedetails/?id=2023513450) (Weapons and Traders)
