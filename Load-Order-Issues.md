@@ -12,7 +12,7 @@ Modder solution: Conditionally add your Defs using LoadFolders or MayRequire so 
 
 **Comps Node**
 
-If a mod is adding a component to a weapon then it need to check for a <comps>. If it adds <comps> without checking it will make this error:
+If a mod is adding a component to a weapon then it need to check for a comps node. If it adds comps node without checking it will make this error:
 
   _XML error: Duplicate XML node name comps in this XML block:_
 
