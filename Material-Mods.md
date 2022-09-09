@@ -4,6 +4,10 @@ We're looking to expand this section by adding more support, it's just a matter 
 Primitive Ammo can be crafted with Bone with these mods:
 * [Rim of Madness - Bones](https://steamcommunity.com/sharedfiles/filedetails/?id=1180573408)
 
+Preindustrial Ammo can be crafted with Iron with these mods:
+* [Expanded Materials - Metals](https://steamcommunity.com/sharedfiles/filedetails/?id=2259837114)
+* [LITE Expanded Materials - Metals](https://steamcommunity.com/sharedfiles/filedetails/?id=2434786884)
+
 Industrial Ammo can be crafted with Lead with these mods:
 * [Expanded Materials - Metals](https://steamcommunity.com/sharedfiles/filedetails/?id=2259837114)
 * [LITE Expanded Materials - Metals](https://steamcommunity.com/sharedfiles/filedetails/?id=2434786884)
