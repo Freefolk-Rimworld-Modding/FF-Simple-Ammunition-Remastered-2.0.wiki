@@ -1,3 +1,4 @@
+* [21st Century Arsenal](https://steamcommunity.com/sharedfiles/filedetails/?id=1598963961)(Weapons)
 * [A Rimworld of Magic](https://steamcommunity.com/sharedfiles/filedetails/?id=1201382956)(Weapons)
 * [Apex: Rimworld Legends (Continued)](https://steamcommunity.com/sharedfiles/filedetails/?id=2567847051)(Weapons)
 * [The Black Armory](https://steamcommunity.com/sharedfiles/filedetails/?id=2384135760)(Weapons)
