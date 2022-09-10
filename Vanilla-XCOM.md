@@ -1,0 +1,5 @@
+* [Vanilla XCOM Weapons](https://steamcommunity.com/sharedfiles/filedetails/?id=2831331035)(Weapons)
+* [Vanilla XCOM Chosen Weapons](https://steamcommunity.com/sharedfiles/filedetails/?id=2838512136)(Weapons)
+* [Vanilla XCOM Laser Weapons](https://steamcommunity.com/sharedfiles/filedetails/?id=2848053220)(Weapons)
+* [Vanilla XCOM Magnetic Weapons](https://steamcommunity.com/sharedfiles/filedetails/?id=2835899726)(Weapons)
+* [Vanilla XCOM Plasma Weapons](https://steamcommunity.com/sharedfiles/filedetails/?id=2834362415)(Weapons)
