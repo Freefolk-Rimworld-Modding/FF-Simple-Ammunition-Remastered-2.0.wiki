@@ -4,7 +4,7 @@ Sections are separated by series, author, type, then other, in that order.
 
 We are patching, in order of importance:
 1. Ranged Weapons, but not anything that shouldn't use ammo(Whip), should be single use(Grenades), or use rockets(Reloadable Rockets handles this). We may do patches so grenades and rocket launchers use ammo from this mod, but they would be optional and depend on demand for them. If the weapon is supported by Proper Shotguns we have patches included to adjust balance.
-2. Turrets, so long as it makes sense, Rimatomics is an example of when we do NOT patch turrets, they're fine as is
+2. Turrets, so long as it makes sense, Rimatomics and Medieval Overhaul are examples of when we do NOT patch turrets, they're fine as is
 3. Traders
 4. Scenarios
 5. Hediffs, only if they have ranged attacks. So far this applies to Combat Bionics, Superb Prosthetics, and Fallout Races: The Robots Pack (Continued), Ship Girl Race would too if I could get the patch for it working.
