@@ -12,7 +12,6 @@
 * [Let's Trade! 1.3+](https://steamcommunity.com/sharedfiles/filedetails/?id=2373633407)(Traders)
 * [LTS Military](https://steamcommunity.com/sharedfiles/filedetails/?id=2567789792)(Weapons)
 * [Medieval Overhaul](https://steamcommunity.com/sharedfiles/filedetails/?id=2553700067)(Weapons, Traders, Scenarios)
-* [PlanetSide Endeavor Weapons](https://steamcommunity.com/sharedfiles/filedetails/?id=2856286766)(Weapons)
 * [Potato Cannon](https://steamcommunity.com/sharedfiles/filedetails/?id=2173478297)(Weapons)
 * [RimFantasy - Arcane Weapons](https://steamcommunity.com/sharedfiles/filedetails/?id=2651522590)(Weapons)
 * [Rust: Handmade Weapons](https://steamcommunity.com/sharedfiles/filedetails/?id=2183847606)(Weapons)
