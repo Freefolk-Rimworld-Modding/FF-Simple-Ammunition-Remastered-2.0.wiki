@@ -12,6 +12,7 @@
 * [ALIEN's Armories](https://github.com/Freefolk-Rimworld-Modding/FF-Simple-Ammunition-Remastered-2.0/wiki/ALIEN's-Armories)
 * [Eccentric Tech](https://github.com/Freefolk-Rimworld-Modding/FF-Simple-Ammunition-Remastered-2.0/wiki/Eccentric-Tech)
 * [Fallout Collaboration Project](https://github.com/Freefolk-Rimworld-Modding/FF-Simple-Ammunition-Remastered-2.0/wiki/Fallout-Collaboration-Project)
+* [Gun Nut](https://github.com/Freefolk-Rimworld-Modding/FF-Simple-Ammunition-Remastered-2.0/wiki/Gun-Nut)
 * [PlanetSide](https://github.com/Freefolk-Rimworld-Modding/FF-Simple-Ammunition-Remastered-2.0/wiki/PlanetSide)
 * [Vanilla XCOM](https://github.com/Freefolk-Rimworld-Modding/FF-Simple-Ammunition-Remastered-2.0/wiki/Vanilla-XCOM)
 * [Antyczarnoksiężnik](https://github.com/Freefolk-Rimworld-Modding/FF-Simple-Ammunition-Remastered-2.0/wiki/Antyczarnoksi%C4%99%C5%BCnik)
