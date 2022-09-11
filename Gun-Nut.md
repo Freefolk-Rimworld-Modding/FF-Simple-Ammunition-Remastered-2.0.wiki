@@ -1,0 +1,6 @@
+* [[HRK] Gun Nut - Chapter #1](https://steamcommunity.com/sharedfiles/filedetails/?id=2208576613)(Weapons)
+* [[HRK] Gun Nut - Chapter #2](https://steamcommunity.com/sharedfiles/filedetails/?id=2239800263)(Weapons)
+* [[HRK] Gun Nut - "Item 62" Gauss Rifle](https://steamcommunity.com/sharedfiles/filedetails/?id=2423495653)(Weapons)
+* [[HRK] Gun Nut - Colt Anaconda](https://steamcommunity.com/sharedfiles/filedetails/?id=2437436419)(Weapons)
+* [Custom Glock 20](https://steamcommunity.com/sharedfiles/filedetails/?id=2788783170)(Weapons)
+* [M1 Garand, Winchester 1894 and Colt 1862](https://steamcommunity.com/sharedfiles/filedetails/?id=2788783532)(Weapons)
