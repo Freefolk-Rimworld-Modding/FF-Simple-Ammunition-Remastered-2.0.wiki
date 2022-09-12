@@ -2,4 +2,4 @@
 * [Augmented Vanilla Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=849231601)(Weapons, Proper Shotgun Support)
 * [Federation Faction Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=736172213)(Weapons)
 * [Feral Faction Pack](https://steamcommunity.com/sharedfiles/filedetails/?id=736207111)(Weapons, Proper Shotgun Support)
-* [Security pack](https://steamcommunity.com/sharedfiles/filedetails/?id=736139206)(Turrets)
+* !GitHub only until next Steam update! [Security pack](https://steamcommunity.com/sharedfiles/filedetails/?id=736139206)(Turrets)
