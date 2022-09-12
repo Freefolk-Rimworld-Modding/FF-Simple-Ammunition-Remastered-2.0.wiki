@@ -9,7 +9,7 @@
 * [Astoriel Renewal](https://steamcommunity.com/sharedfiles/filedetails/?id=2532202062)(Traders and Scenarios)
 * [Black Widows (Continued)](https://steamcommunity.com/sharedfiles/filedetails/?id=2243686995)(Weapons)
 * [Borg Race (Continued)](https://steamcommunity.com/sharedfiles/filedetails/?id=2042715537)(Weapons)
-* !GitHub only until next Steam update! [Bori race](https://steamcommunity.com/sharedfiles/filedetails/?id=2819992651)(Weapons)
+* !GitHub only until next Steam update! [Bori race](https://steamcommunity.com/sharedfiles/filedetails/?id=2819992651)(Weapons and Scenarios)
 * [Crystal race](https://steamcommunity.com/sharedfiles/filedetails/?id=1338611415)(Scenarios)
 * [Cutebold Race](https://steamcommunity.com/sharedfiles/filedetails/?id=2147295726)(Scenarios)
 * [Doctor Who - Playable Dalek Race](https://steamcommunity.com/sharedfiles/filedetails/?id=1510325200)(Weapons)
