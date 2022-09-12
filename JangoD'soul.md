@@ -1,5 +1,5 @@
 * [[JDS] The Forge - Caesar Legion Armory](https://steamcommunity.com/sharedfiles/filedetails/?id=2130579208)(Weapons)
-* [Dusk Armory](https://steamcommunity.com/sharedfiles/filedetails/?id=2661125356)(Weapons)
+* [Dusk Armory](https://steamcommunity.com/sharedfiles/filedetails/?id=2661125356)(Weapons, Proper Shotgun Support)
 * [[JDS] Exiled Dawn](https://steamcommunity.com/sharedfiles/filedetails/?id=2092014538)(Weapons)
 * [[JDS] The Forge - Exiled Dawn Armory](https://steamcommunity.com/sharedfiles/filedetails/?id=2096717820)(Weapons)
 * [[JDS] The Forge - NCR Armory](https://steamcommunity.com/sharedfiles/filedetails/?id=2108149360)(Weapons)
