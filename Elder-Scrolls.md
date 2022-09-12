@@ -1,0 +1,2 @@
+* !GitHub only until next Steam update! [TESV - Dwemer Weapons](https://steamcommunity.com/sharedfiles/filedetails/?id=2833421928)(Weapons)
+* !GitHub only until next Steam update! [UESCPE - Imperial Armory](https://steamcommunity.com/sharedfiles/filedetails/?id=2832374022)(Weapons)
