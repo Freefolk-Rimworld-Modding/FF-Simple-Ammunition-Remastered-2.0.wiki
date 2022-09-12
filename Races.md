@@ -48,7 +48,7 @@
 * [Novakid Race (Continued)](https://steamcommunity.com/sharedfiles/filedetails/?id=2048338847)(Scenarios)
 * [Nyaron race](https://steamcommunity.com/sharedfiles/filedetails/?id=1854376306)(Weapons, Traders, and Scenarios)
 * [Nyaron race Lite](https://steamcommunity.com/sharedfiles/filedetails/?id=2638886614)(Traders)
-* [Orassans](https://steamcommunity.com/sharedfiles/filedetails/?id=1541519487)(Weapons and Scenarios)
+* [Orassans](https://steamcommunity.com/sharedfiles/filedetails/?id=1541519487)(Weapons, Scenarios, Proper Shotgun Support)
 * [Orc Playable Race (Continued)](https://steamcommunity.com/sharedfiles/filedetails/?id=2856936758)(Scenarios)
 * [Paniel the Automata](https://steamcommunity.com/sharedfiles/filedetails/?id=2649305776)(Weapons and Traders)
 * [Pawnbold Race](https://steamcommunity.com/sharedfiles/filedetails/?id=2104039874)(Scenarios)
